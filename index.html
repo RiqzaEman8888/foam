@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>task no 08</title>
+    <style> 
+        body{
+          font-family: sans-serif; 
+          background: #f9f9f9; 
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          margin: 0%;
+          min-height: 100vh;
+        }
+         .form-container{
+         background: #fff;
+            display: flex;
+            justify-self: center;
+            align-items: stretch;
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            box-shadow: 0 0 10px rgba(0,0,0 ,0.1);
+}
+         .form-left,.form-right{
+            flex: 1;
+            padding:40px ;
+        } 
+        form-left h2{
+            
+            margin-left:40px;
+        }
+        form{
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            margin: 0;
+            padding-top: 10px;
+            padding-bottom: 50px;
+            margin-top: 0px;
+            
+        }
+        label{
+            margin-top: 20px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+        input,textarea{
+            width: 100%;
+            padding: 12px;
+            margin-top: 5px ;
+            font-size: 14px;
+            border: 1px solid #ccc;
+            border-radius: 3px;
+        }
+        textarea{
+            resize: vertical;
+            height: 100px;
+        }
+        button{
+            background: #5cb85c;
+            color: white;
+            border: none;
+            padding: 10px;
+            margin-top: 20px;
+            border-radius: 3px;
+            cursor: pointer;
+            width: 150px;
+        }
+        .form-right{
+            
+    display: flex;
+    align-items: flex-end; /* bottom */
+    justify-content: center;
+}
+
+.form-right img{
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+}
+        h1{
+            text-align: center;
+            margin-bottom: 50px;
+        } 
+        .row{
+            display: flex;
+            gap: 40px;
+        }
+        .row .input-group{                                                             
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        .form-title{
+    margin-bottom: 50px;
+    margin-top: 0;
+    text-align: left;
+}
+        
+    </style>
+</head>
+<body>
+   <div>
+    <h1> Contact Form #08</h1>
+    <div class="form-container">
+         <div class="form-left"> 
+        <form>
+            <h2 class="form-title" style="margin-left:40px ; margin-top: 50px; margin-bottom: 30px; margin-left: 20px;" > Get in touch with us</h2>
+            <div class="row">
+                <div class="input-group">
+        <Label for="name">FULL NAME </LAbel>
+        <input type="text" name  = " Name "placeholder=" Name" >
+        </div>
+        <div class="input-group">
+        <Label for="email"> EMAIL ADDRESS</LAbel>
+        <input type="email" name=" Email" placeholder="Email">
+        </div>
+        </div>
+        <label for=" name"> SUBJECT</label>
+        <input type="text" name="subject" placeholder="subject">
+        <label for="name" > MESSAGE</label>
+        <textarea rows="4" name="Message"  placeholder="Message"></textarea>
+        <button type="submit"> Send Message</button>
+        </form>
+    </div> 
+
+    <div class="form-right"><img src="https://tse1.mm.bing.net/th/id/OIP.x45JtALoWqOvHJRHS57KCAHaFE?pid=Api&h=220&P=0" alt="image" height="200px"></div>
+   </div> 
+   </div>
+</body>
+</html>
